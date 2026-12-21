@@ -66,8 +66,7 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Cookie consent');
     box.innerHTML =
-      '<p>We use Google Analytics cookies, only if you allow them, to see how visitors use this site. ' +
-      '<a href="privacy.html#cookies">Read our Privacy Policy</a>.</p>' +
+      '<p>We use Google Analytics cookies, only if you allow them, to see how visitors use this site.</p>' +
       '<div class="cx-row"><button type="button" data-cx="deny">Decline</button><button type="button" data-cx="grant">Accept</button></div>';
     box.appendChild(css);
     box.addEventListener('click', function (e) {
