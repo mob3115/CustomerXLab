@@ -148,7 +148,7 @@ body::after {
 }
 
 /* ─── NAV ─── */
-nav {
+#main-nav {
   position: fixed; top: 0; left: 0; right: 0;
   z-index: 100; padding: 0 5%; height: 72px;
   display: flex; align-items: center; justify-content: space-between;
@@ -194,7 +194,7 @@ nav {
   .nav-links { gap: 18px; }
   .nav-links a { font-size: 12px; letter-spacing: 0.05em; }
   .nav-links a.nav-cta { padding: 8px 14px; font-size: 12px; }
-  nav { padding: 0 4%; }
+  #main-nav { padding: 0 4%; }
 }
 .nav-toggle {
   display: none; flex-direction: column; gap: 5px; cursor: pointer;
@@ -987,7 +987,7 @@ footer {
 /* ─── SMALL MOBILE (≤480px) ─── */
 @media (max-width: 480px) {
   /* Nav */
-  nav { padding: 0 4%; }
+  #main-nav { padding: 0 4%; }
   .nav-logo { font-size: 14px; }
 
   /* Hero */
@@ -1084,7 +1084,7 @@ footer {
 <nav id="main-nav" aria-label="Primary navigation">
   <a class="nav-logo" href="#" aria-label="Customer X Lab, home">
     <!-- Dot-grid logo mark (matches brand asset) -->
-    <svg width="26" height="28" viewBox="0 0 429 462" aria-hidden="true" focusable="false" style="flex-shrink:0"><circle cx="42" cy="42" r="42" fill="#E49B2E"/><circle cx="42" cy="168" r="42" fill="#D9D9D9"/><circle cx="42" cy="294" r="42" fill="#D9D9D9"/><circle cx="42" cy="420" r="42" fill="#E49B2E"/><circle cx="157" cy="105" r="42" fill="#D9D9D9"/><circle cx="157" cy="231" r="42" fill="#E49B2E"/><circle cx="157" cy="357" r="42" fill="#D9D9D9"/><circle cx="272" cy="168" r="42" fill="#E49B2E"/><circle cx="272" cy="294" r="42" fill="#787878"/><circle cx="387" cy="231" r="42" fill="#E49B2E"/></svg>
+    <svg width="38" height="41" viewBox="0 0 429 462" aria-hidden="true" focusable="false" style="flex-shrink:0"><circle cx="42" cy="42" r="42" fill="#E49B2E"/><circle cx="42" cy="168" r="42" fill="#D9D9D9"/><circle cx="42" cy="294" r="42" fill="#D9D9D9"/><circle cx="42" cy="420" r="42" fill="#E49B2E"/><circle cx="157" cy="105" r="42" fill="#D9D9D9"/><circle cx="157" cy="231" r="42" fill="#E49B2E"/><circle cx="157" cy="357" r="42" fill="#D9D9D9"/><circle cx="272" cy="168" r="42" fill="#E49B2E"/><circle cx="272" cy="294" r="42" fill="#787878"/><circle cx="387" cy="231" r="42" fill="#E49B2E"/></svg>
     <span style="font-family:'DM Sans',sans-serif;font-weight:800;font-size:15px;letter-spacing:0.01em;color:var(--text);">Customer <span style="color:var(--orange);">X</span> Lab</span>
   </a>
   <ul class="nav-links">
@@ -1668,7 +1668,7 @@ footer {
     <div class="footer-top">
       <div class="footer-brand">
         <a class="footer-logo" href="#" aria-label="Customer X Lab, home" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;">
-          <svg width="22" height="24" viewBox="0 0 429 462" aria-hidden="true" focusable="false" style="flex-shrink:0"><circle cx="42" cy="42" r="42" fill="#E49B2E"/><circle cx="42" cy="168" r="42" fill="#D9D9D9"/><circle cx="42" cy="294" r="42" fill="#D9D9D9"/><circle cx="42" cy="420" r="42" fill="#E49B2E"/><circle cx="157" cy="105" r="42" fill="#D9D9D9"/><circle cx="157" cy="231" r="42" fill="#E49B2E"/><circle cx="157" cy="357" r="42" fill="#D9D9D9"/><circle cx="272" cy="168" r="42" fill="#E49B2E"/><circle cx="272" cy="294" r="42" fill="#787878"/><circle cx="387" cy="231" r="42" fill="#E49B2E"/></svg>
+          <svg width="34" height="37" viewBox="0 0 429 462" aria-hidden="true" focusable="false" style="flex-shrink:0"><circle cx="42" cy="42" r="42" fill="#E49B2E"/><circle cx="42" cy="168" r="42" fill="#D9D9D9"/><circle cx="42" cy="294" r="42" fill="#D9D9D9"/><circle cx="42" cy="420" r="42" fill="#E49B2E"/><circle cx="157" cy="105" r="42" fill="#D9D9D9"/><circle cx="157" cy="231" r="42" fill="#E49B2E"/><circle cx="157" cy="357" r="42" fill="#D9D9D9"/><circle cx="272" cy="168" r="42" fill="#E49B2E"/><circle cx="272" cy="294" r="42" fill="#787878"/><circle cx="387" cy="231" r="42" fill="#E49B2E"/></svg>
           <span style="font-family:'DM Sans',sans-serif;font-weight:800;font-size:15px;color:var(--text);">Customer <span style="color:var(--orange);">X</span> Lab</span>
         </a>
         <p class="footer-tagline">Turning strangers into friends, and friends into brand advocates.</p>
